@@ -1,10 +1,12 @@
 ## Features
 - Get Inventories by Products
-- Track stock levels by keeping thei history
+- Track stock levels by keeping their history
 - Handle inventory transactions
 - Update inventory records by entry or exit
 - Ensure data integrity with validation
 - Secure access with JWT authentication
+
+> The service will be available at `http://localhost:15269` or `https://localhost:15475`.
 
 ## API Endpoints
 
